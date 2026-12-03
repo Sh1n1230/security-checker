@@ -59,7 +59,7 @@ Issues = "https://github.com/Sh1n1230/security-checker/issues"
 # 同じ版をここにも書いてハッシュを uv.lock に固定し、リリースと Docker のビルドで検証する (#247)
 build = ["hatchling==1.33.0"]
 # CI の lint-ci ジョブが使う検査ツール
-ci-lint = ["shellcheck-py==0.11.0.1", "zizmor==1.32.0"]
+ci-lint = ["shellcheck-py==0.11.0.1", "zizmor==1.33.1"]
 dev = [
   "jsonschema[format-nongpl]>=4.26.0",
   "mypy>=2.4.1",
