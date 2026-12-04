@@ -2,6 +2,21 @@
 
 **English** | [日本語](README.ja.md)
 
+> [!WARNING]
+> **This project has ended and the repository is archived (December 2026).** It will not receive
+> fixes, including security fixes.
+>
+> The goal was a security gate in CI built on tools made by security experts. Established tools
+> already do this well, so maintaining a home-grown triage layer was no longer worth it.
+> Alternatives:
+>
+> - GitHub's own features: CodeQL (code scanning), Dependabot (dependency vulnerabilities), secret
+>   scanning with push protection
+> - A triage service that aggregates open-source scanners, such as [Aikido](https://www.aikido.dev/)
+> - For re-reviewing scanner findings with LLMs: [OWASP Xpsd](https://github.com/OWASP/Xpsd)
+>
+> Workflows pinned to a commit SHA keep working, but please migrate.
+
 [![CI](https://github.com/Sh1n1230/security-checker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sh1n1230/security-checker/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Sh1n1230/security-checker/badge)](https://scorecard.dev/viewer/?uri=github.com/Sh1n1230/security-checker)
 [![Release](https://img.shields.io/github/v/release/Sh1n1230/security-checker)](https://github.com/Sh1n1230/security-checker/releases)

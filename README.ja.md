@@ -2,6 +2,19 @@
 
 [English](README.md) | **日本語**
 
+> [!WARNING]
+> **このプロジェクトは終了し、リポジトリはアーカイブしました (2026 年 12 月)。** セキュリティの修正を含め、
+> 今後は修正しません。
+>
+> 目的は、セキュリティの専門家が作った道具で、CI にセキュリティの関門を置くことでした。それは既存の道具で
+> 十分に実現できるため、自前のトリアージの層を保守する意味が無くなりました。代わりの道具:
+>
+> - GitHub 自身の機能: CodeQL (code scanning)、Dependabot (依存の脆弱性)、secret scanning と push protection
+> - OSS のスキャナをまとめてトリアージするサービス ([Aikido](https://www.aikido.dev/) など)
+> - スキャナの検出を LLM で再審査したい場合: [OWASP Xpsd](https://github.com/OWASP/Xpsd)
+>
+> コミットの SHA で固定した workflow は動き続けますが、移行してください。
+
 [![CI](https://github.com/Sh1n1230/security-checker/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sh1n1230/security-checker/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Sh1n1230/security-checker/badge)](https://scorecard.dev/viewer/?uri=github.com/Sh1n1230/security-checker)
 [![Release](https://img.shields.io/github/v/release/Sh1n1230/security-checker)](https://github.com/Sh1n1230/security-checker/releases)
